@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios Resolvidos - Sistema Métrico e Decimais</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #4a90e2;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #4a90e2;
+            font-size: 1.2em;
+        }
+        
+        .instructions {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4a90e2;
+        }
+        
+        .exercise {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4a90e2;
+            page-break-inside: avoid;
+        }
+        
+        .exercise:nth-child(even) {
+            border-left-color: #e74c3c;
+        }
+        
+        .question {
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            font-size: 18px;
+        }
+        
+        .solution {
+            background-color: #f0f7ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 3px solid #3498db;
+        }
+        
+        .step {
+            margin-bottom: 10px;
+            padding-left: 10px;
+        }
+        
+        .final-answer {
+            font-weight: bold;
+            color: #27ae60;
+            margin-top: 10px;
+            padding: 8px;
+            background-color: #e8f8ef;
+            border-radius: 4px;
+            border-left: 3px solid #27ae60;
+        }
+        
+        .conversion-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .conversion-table th, .conversion-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        
+        .conversion-table th {
+            background-color: #4a90e2;
+            color: white;
+        }
+        
+        .conversion-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #7f8c8d;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 10px;
+            }
+            
+            .instructions {
+                background-color: transparent;
+                border: 1px solid #4a90e2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Exercícios Resolvidos - Sistema Métrico e Operações com Decimais</h1>
+            <p class="subtitle">20 questões com resolução passo a passo</p>
+        </header>
+        
+        <div class="instructions">
+            <h3>Instruções:</h3>
+            <p>Esta página contém 20 exercícios resolvidos sobre conversões no sistema métrico e operações com números decimais.</p>
+            <p>Cada exercício apresenta a pergunta, seguida da resolução detalhada passo a passo e a resposta final.</p>
+        </div>
+        
+        <table class="conversion-table">
+            <thead>
+                <tr>
+                    <th>Unidade</th>
+                    <th>Símbolo</th>
+                    <th>Equivalência em metros</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Quilômetro</td>
+                    <td>km</td>
+                    <td>1.000 m</td>
+                </tr>
+                <tr>
+                    <td>Hectômetro</td>
+                    <td>hm</td>
+                    <td>100 m</td>
+                </tr>
+                <tr>
+                    <td>Decâmetro</td>
+                    <td>dam</td>
+                    <td>10 m</td>
+                </tr>
+                <tr>
+                    <td>Metro</td>
+                    <td>m</td>
+                    <td>1 m</td>
+                </tr>
+                <tr>
+                    <td>Decímetro</td>
+                    <td>dm</td>
+                    <td>0,1 m</td>
+                </tr>
+                <tr>
+                    <td>Centímetro</td>
+                    <td>cm</td>
+                    <td>0,01 m</td>
+                </tr>
+                <tr>
+                    <td>Milímetro</td>
+                    <td>mm</td>
+                    <td>0,001 m</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div id="exercises-container">
+            <!-- Exercício 1 -->
+            <div class="exercise">
+                <div class="question">1. Converta 3,5 metros para centímetros.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 metro = 100 centímetros.</div>
+                    <div class="step">Portanto, para converter metros para centímetros, multiplicamos por 100.</div>
+                    <div class="step">3,5 m × 100 = 350 cm</div>
+                    <div class="final-answer">Resposta: 350 cm</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 2 -->
+            <div class="exercise">
+                <div class="question">2. Converta 450 centímetros para metros.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 metro = 100 centímetros.</div>
+                    <div class="step">Portanto, para converter centímetros para metros, dividimos por 100.</div>
+                    <div class="step">450 cm ÷ 100 = 4,5 m</div>
+                    <div class="final-answer">Resposta: 4,5 m</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 3 -->
+            <div class="exercise">
+                <div class="question">3. Calcule: 2,5 × 3,4</div>
+                <div class="solution">
+                    <div class="step">Multiplicamos normalmente, ignorando as vírgulas: 25 × 34 = 850</div>
+                    <div class="step">Contamos o total de casas decimais nos fatores: 2,5 tem 1 casa decimal e 3,4 tem 1 casa decimal, totalizando 2 casas decimais.</div>
+                    <div class="step">Colocamos a vírgula no resultado, contando 2 casas da direita para a esquerda: 8,50</div>
+                    <div class="final-answer">Resposta: 8,5</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 4 -->
+            <div class="exercise">
+                <div class="question">4. Calcule: 7,2 ÷ 0,8</div>
+                <div class="solution">
+                    <div class="step">Para facilitar, multiplicamos ambos os números por 10 para eliminar as casas decimais: 72 ÷ 8</div>
+                    <div class="step">72 ÷ 8 = 9</div>
+                    <div class="final-answer">Resposta: 9</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 5 -->
+            <div class="exercise">
+                <div class="question">5. Converta 2,8 km para metros.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 km = 1000 m.</div>
+                    <div class="step">Portanto, para converter km para metros, multiplicamos por 1000.</div>
+                    <div class="step">2,8 km × 1000 = 2800 m</div>
+                    <div class="final-answer">Resposta: 2800 m</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 6 -->
+            <div class="exercise">
+                <div class="question">6. Converta 1500 mm para metros.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 m = 1000 mm.</div>
+                    <div class="step">Portanto, para converter mm para metros, dividimos por 1000.</div>
+                    <div class="step">1500 mm ÷ 1000 = 1,5 m</div>
+                    <div class="final-answer">Resposta: 1,5 m</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 7 -->
+            <div class="exercise">
+                <div class="question">7. Calcule: 0,75 × 0,4</div>
+                <div class="solution">
+                    <div class="step">Multiplicamos normalmente, ignorando as vírgulas: 75 × 4 = 300</div>
+                    <div class="step">Contamos o total de casas decimais nos fatores: 0,75 tem 2 casas decimais e 0,4 tem 1 casa decimal, totalizando 3 casas decimais.</div>
+                    <div class="step">Colocamos a vírgula no resultado, contando 3 casas da direita para a esquerda: 0,300</div>
+                    <div class="final-answer">Resposta: 0,3</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 8 -->
+            <div class="exercise">
+                <div class="question">8. Calcule: 15,6 ÷ 3</div>
+                <div class="solution">
+                    <div class="step">Dividimos normalmente: 15,6 ÷ 3</div>
+                    <div class="step">15 ÷ 3 = 5</div>
+                    <div class="step">0,6 ÷ 3 = 0,2</div>
+                    <div class="step">5 + 0,2 = 5,2</div>
+                    <div class="final-answer">Resposta: 5,2</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 9 -->
+            <div class="exercise">
+                <div class="question">9. Converta 4,25 m para cm.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 m = 100 cm.</div>
+                    <div class="step">Portanto, para converter metros para centímetros, multiplicamos por 100.</div>
+                    <div class="step">4,25 m × 100 = 425 cm</div>
+                    <div class="final-answer">Resposta: 425 cm</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 10 -->
+            <div class="exercise">
+                <div class="question">10. Converta 320 cm para m.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 m = 100 cm.</div>
+                    <div class="step">Portanto, para converter centímetros para metros, dividimos por 100.</div>
+                    <div class="step">320 cm ÷ 100 = 3,2 m</div>
+                    <div class="final-answer">Resposta: 3,2 m</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 11 -->
+            <div class="exercise">
+                <div class="question">11. Calcule: 1,25 × 8</div>
+                <div class="solution">
+                    <div class="step">Multiplicamos normalmente: 1,25 × 8</div>
+                    <div class="step">1 × 8 = 8</div>
+                    <div class="step">0,25 × 8 = 2</div>
+                    <div class="step">8 + 2 = 10</div>
+                    <div class="final-answer">Resposta: 10</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 12 -->
+            <div class="exercise">
+                <div class="question">12. Calcule: 9,45 ÷ 1,5</div>
+                <div class="solution">
+                    <div class="step">Para facilitar, multiplicamos ambos os números por 10 para eliminar as casas decimais: 94,5 ÷ 15</div>
+                    <div class="step">94,5 ÷ 15 = 6,3</div>
+                    <div class="final-answer">Resposta: 6,3</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 13 -->
+            <div class="exercise">
+                <div class="question">13. Converta 0,8 km para m.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 km = 1000 m.</div>
+                    <div class="step">Portanto, para converter km para metros, multiplicamos por 1000.</div>
+                    <div class="step">0,8 km × 1000 = 800 m</div>
+                    <div class="final-answer">Resposta: 800 m</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 14 -->
+            <div class="exercise">
+                <div class="question">14. Converta 2500 m para km.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 km = 1000 m.</div>
+                    <div class="step">Portanto, para converter metros para km, dividimos por 1000.</div>
+                    <div class="step">2500 m ÷ 1000 = 2,5 km</div>
+                    <div class="final-answer">Resposta: 2,5 km</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 15 -->
+            <div class="exercise">
+                <div class="question">15. Calcule: 3,75 × 2,4</div>
+                <div class="solution">
+                    <div class="step">Multiplicamos normalmente, ignorando as vírgulas: 375 × 24 = 9000</div>
+                    <div class="step">Contamos o total de casas decimais nos fatores: 3,75 tem 2 casas decimais e 2,4 tem 1 casa decimal, totalizando 3 casas decimais.</div>
+                    <div class="step">Colocamos a vírgula no resultado, contando 3 casas da direita para a esquerda: 9,000</div>
+                    <div class="final-answer">Resposta: 9</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 16 -->
+            <div class="exercise">
+                <div class="question">16. Calcule: 18,9 ÷ 0,9</div>
+                <div class="solution">
+                    <div class="step">Para facilitar, multiplicamos ambos os números por 10 para eliminar as casas decimais: 189 ÷ 9</div>
+                    <div class="step">189 ÷ 9 = 21</div>
+                    <div class="final-answer">Resposta: 21</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 17 -->
+            <div class="exercise">
+                <div class="question">17. Converta 5,6 m para mm.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 m = 1000 mm.</div>
+                    <div class="step">Portanto, para converter metros para milímetros, multiplicamos por 1000.</div>
+                    <div class="step">5,6 m × 1000 = 5600 mm</div>
+                    <div class="final-answer">Resposta: 5600 mm</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 18 -->
+            <div class="exercise">
+                <div class="question">18. Converta 8400 mm para m.</div>
+                <div class="solution">
+                    <div class="step">Sabemos que 1 m = 1000 mm.</div>
+                    <div class="step">Portanto, para converter milímetros para metros, dividimos por 1000.</div>
+                    <div class="step">8400 mm ÷ 1000 = 8,4 m</div>
+                    <div class="final-answer">Resposta: 8,4 m</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 19 -->
+            <div class="exercise">
+                <div class="question">19. Calcule: 0,125 × 8</div>
+                <div class="solution">
+                    <div class="step">Multiplicamos normalmente: 0,125 × 8</div>
+                    <div class="step">125 × 8 = 1000</div>
+                    <div class="step">Como 0,125 tem 3 casas decimais, o resultado terá 3 casas decimais: 1,000</div>
+                    <div class="final-answer">Resposta: 1</div>
+                </div>
+            </div>
+            
+            <!-- Exercício 20 -->
+            <div class="exercise">
+                <div class="question">20. Calcule: 10,8 ÷ 2,4</div>
+                <div class="solution">
+                    <div class="step">Para facilitar, multiplicamos ambos os números por 10 para eliminar as casas decimais: 108 ÷ 24</div>
+                    <div class="step">108 ÷ 24 = 4,5</div>
+                    <div class="final-answer">Resposta: 4,5</div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Exercícios de matemática - Sistema métrico e operações com decimais</p>
+        </footer>
+    </div>
+</body>
+</html>
